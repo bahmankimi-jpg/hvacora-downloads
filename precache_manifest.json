@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "url": "assets/AssetManifest.25f1349d.bin",
+      "hash": "25f1349d",
+      "size": 74,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/AssetManifest.bin.0ba60d64.json",
+      "hash": "0ba60d64",
+      "size": 102,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/FontManifest.f9df5d2f.json",
+      "hash": "f9df5d2f",
+      "size": 176,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/NOTICES.96aa362f",
+      "hash": "96aa362f",
+      "size": 1362531,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/autumn_alley.2ad2a3f7.webp",
+      "hash": "2ad2a3f7",
+      "size": 485872,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/fonts/MaterialIcons-Regular.44515631.otf",
+      "hash": "44515631",
+      "size": 5940,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/fonts/fallback/Roboto-Regular.79e85140.ttf",
+      "hash": "79e85140",
+      "size": 171676,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/stretch_effect.ab412f07.frag",
+      "hash": "ab412f07",
+      "size": 6737,
+      "urlHashed": true
+    },
+    {
+      "url": "canvaskit/canvaskit.js",
+      "hash": "4719b51c",
+      "size": 87031,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/canvaskit.wasm",
+      "hash": "f3c2ff16",
+      "size": 7315452,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/chromium/canvaskit.js",
+      "hash": "b836e30a",
+      "size": 86270,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/chromium/canvaskit.wasm",
+      "hash": "e269e717",
+      "size": 5463539,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm.js",
+      "hash": "02e82120",
+      "size": 63987,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm.wasm",
+      "hash": "eee8d996",
+      "size": 3612593,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm_heavy.js",
+      "hash": "545e678b",
+      "size": 64100,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm_heavy.wasm",
+      "hash": "7f038b46",
+      "size": 5232730,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/webparagraph/canvaskit.js",
+      "hash": "6a95972e",
+      "size": 76114,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/webparagraph/canvaskit.wasm",
+      "hash": "01f0337c",
+      "size": 3753480,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/wimp.js",
+      "hash": "7a8fd95f",
+      "size": 59634,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/wimp.wasm",
+      "hash": "01d9aac3",
+      "size": 3604775,
+      "urlHashed": false
+    },
+    {
+      "url": "favicon.png",
+      "hash": "e3018a7a",
+      "size": 775,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter.js",
+      "hash": "d2e7708f",
+      "size": 13169,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter_bootstrap.js",
+      "hash": "cc122343",
+      "size": 14688,
+      "urlHashed": false
+    },
+    {
+      "url": "hvacora_platform.js",
+      "hash": "ff6d4c9b",
+      "size": 3152,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-192.png",
+      "hash": "1b2e018c",
+      "size": 21586,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-512.png",
+      "hash": "fef44010",
+      "size": 86777,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-192.png",
+      "hash": "1b2e018c",
+      "size": 21586,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-512.png",
+      "hash": "8398656d",
+      "size": 86777,
+      "urlHashed": false
+    },
+    {
+      "url": "index.html",
+      "hash": "34fcb9d4",
+      "size": 2395,
+      "urlHashed": false
+    },
+    {
+      "url": "main.dart.b0cf0229.js",
+      "hash": "b0cf0229",
+      "size": 3962498,
+      "urlHashed": true
+    },
+    {
+      "url": "manifest.json",
+      "hash": "d714d6e4",
+      "size": 833,
+      "urlHashed": false
+    },
+    {
+      "url": "version.json",
+      "hash": "f7cc937b",
+      "size": 93,
+      "urlHashed": false
+    }
+  ]
+}
