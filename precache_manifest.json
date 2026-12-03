@@ -141,7 +141,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "cc122343",
+      "hash": "e26d2c4f",
       "size": 14688,
       "urlHashed": false
     },
@@ -149,6 +149,18 @@
       "url": "hvacora_platform.js",
       "hash": "ff6d4c9b",
       "size": 3152,
+      "urlHashed": false
+    },
+    {
+      "url": "hvacora_precache.js",
+      "hash": "4722bc7f",
+      "size": 1327,
+      "urlHashed": false
+    },
+    {
+      "url": "hvacora_sw.js",
+      "hash": "2e7d6104",
+      "size": 1228,
       "urlHashed": false
     },
     {
@@ -177,14 +189,14 @@
     },
     {
       "url": "index.html",
-      "hash": "34fcb9d4",
-      "size": 2395,
+      "hash": "dd27af0a",
+      "size": 2413,
       "urlHashed": false
     },
     {
-      "url": "main.dart.b0cf0229.js",
-      "hash": "b0cf0229",
-      "size": 3962498,
+      "url": "main.dart.747e5483.js",
+      "hash": "747e5483",
+      "size": 3942310,
       "urlHashed": true
     },
     {
@@ -195,7 +207,7 @@
     },
     {
       "url": "version.json",
-      "hash": "f7cc937b",
+      "hash": "579090dd",
       "size": 93,
       "urlHashed": false
     }
